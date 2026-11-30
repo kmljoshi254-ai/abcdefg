@@ -91,7 +91,7 @@ interface Remaining {
   seconds: number;
 }
 
-const DEFAULT_TARGET = new Date('2026-11-25T00:00:00+05:30');
+const DEFAULT_TARGET = new Date('2026-11-27T00:00:00+05:30');
 
 async function getRemaining(targetTime: number) {
   const res = await fetch('/api/time', { cache: 'no-store' });
@@ -118,10 +118,10 @@ type UnitKey = 'days' | 'hours' | 'minutes' | 'seconds';
 
 export default function ShowtimeCountdown({
   targetDate,
-  tickerText = 'HAPPY BIRTHDAY ANNU ·',
-  marqueeTitle = "Annu's Birthday",
-  marqueeSub = "forever yours, made with all my love for Annu ❤️",
-  doorsText = 'celebrating Annu',
+  tickerText = 'HAPPY BIRTHDAY PALU ·',
+  marqueeTitle = "palu's Birthday",
+  marqueeSub = "forever yours, made with all my love for palu ❤️",
+  doorsText = 'celebrating palu',
   songSrc,
   songVolume = 0.6,
   redirectTo,
